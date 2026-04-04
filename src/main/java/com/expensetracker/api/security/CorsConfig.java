@@ -14,10 +14,11 @@ public class CorsConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**")
-                        .allowedOrigins(
-//                                "http://localhost:5173",          // frontend local
-                                "https://expense-tracker-frontend-lwhb.onrender.com" // frontend deploy
-                        )
+//                        .allowedOrigins(
+////                                "http://localhost:5173",          // frontend local
+//                                "https://expense-tracker-frontend-lwhb.onrender.com" // frontend deploy
+//                        )
+                        .allowedOriginPatterns("*")
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*")
                         .allowCredentials(true);
