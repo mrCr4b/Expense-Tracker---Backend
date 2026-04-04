@@ -15,7 +15,7 @@ public class CorsConfig {
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**")
                         .allowedOrigins(
-                                "http://localhost:5173",          // frontend local
+//                                "http://localhost:5173",          // frontend local
                                 "https://expense-tracker-frontend-lwhb.onrender.com" // frontend deploy
                         )
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")

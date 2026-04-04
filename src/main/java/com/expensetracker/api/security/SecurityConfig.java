@@ -42,6 +42,7 @@ public class SecurityConfig {
                 .cors(Customizer.withDefaults())
                 .csrf(csrf -> csrf.disable())
                 .authorizeHttpRequests(auth -> auth
+                                .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll() // ⭐ thêm dòng này
 //                        .requestMatchers(HttpMethod.GET, "/**").permitAll()
                                 .requestMatchers("/api/auth/**").permitAll()
 
